@@ -25,7 +25,7 @@ except ImportError:
     pass
 
 
-__version__ = "0.0.11"
+__version__ = "0.0.12"
 
 version = f"{__version__}, Python {sys.version}"
 
