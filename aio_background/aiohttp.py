@@ -1,11 +1,10 @@
-import uuid
 from typing import Any, AsyncIterator, Callable, Coroutine
 
 import aiohttp.web
 
 from .job import Job
 
-_KEY = f"{__package__}.{uuid.uuid4()}"
+_KEY = aiohttp.web.AppKey("jobs", list[Job])
 
 
 def setup_ctx(

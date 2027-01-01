@@ -1,3 +1,8 @@
+## v0.0.12 (2027-01-01)
+
+* Store jobs of an application under `aiohttp.web.AppKey` instead of a string, requires aiohttp 3.9 or newer
+
+
 ## v0.0.11 (2025-03-12)
 
 * [Support python 3.13](https://github.com/anna-money/aio-background/pull/234)
